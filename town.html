@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Website - My Town</title>
+
+    <!-- Liaison avec le CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="town">
+
+    <!-- Barre de navigation -->
+    <header id="top">
+        <nav>
+            <ul>
+                <li><a class="nav-home" href="index.html">Home</a></li>
+                <li><a class="nav-cv" href="cv.html">My Resume</a></li>
+                <li><a class="nav-interests" href="interests.html">My Interests</a></li>
+                <li><a class="nav-culture" href="culture.html">Books &amp; Films</a></li>
+                <li><a class="nav-town" href="town.html" aria-current="page">My Town</a></li>
+                <li><a class="nav-iut" href="iut.html">My IUT</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Titre principal -->
+        <h1>MY TOWN</h1>
+
+        <!-- Presentation de la ville -->
+        <section class="town-presentation">
+
+            <p>
+                Click on the sky to check the current weather,
+                or click on the buildings to discover the history of Dreux.
+            </p>
+
+            <!-- Image cliquable -->
+            <div class="town-image">
+
+                <img src="images/town.jpg"
+                     alt="Panoramic view of Dreux"
+                     width="800"
+                     height="480"
+                     usemap="#dreux-map">
+
+                <!-- Definition des zones cliquables -->
+                <map name="dreux-map">
+
+                    <!-- Zone du ciel -->
+                    <area shape="rect"
+                          coords="0,0,800,215"
+                          href="https://meteofrance.com/previsions-meteo-france/dreux/28100"
+                          alt="Current weather in Dreux"
+                          title="Current weather in Dreux"
+                          target="_blank"
+                          rel="noopener">
+
+                    <!-- Zone des batiments -->
+                    <area shape="rect"
+                          coords="0,215,800,480"
+                          href="https://fr.wikipedia.org/wiki/Dreux#Histoire"
+                          alt="History of Dreux"
+                          title="History of Dreux"
+                          target="_blank"
+                          rel="noopener">
+
+                </map>
+
+            </div>
+
+            <!-- Liens supplementaires -->
+            <p class="town-links">
+                <a href="https://meteofrance.com/previsions-meteo-france/dreux/28100"
+                   target="_blank" rel="noopener">Current weather</a>
+                |
+                <a href="https://fr.wikipedia.org/wiki/Dreux#Histoire"
+                   target="_blank" rel="noopener">History of Dreux</a>
+            </p>
+
+        </section>
+
+        <!-- Presentation audio -->
+        <section class="town-audio">
+
+            <h2>Listen to my presentation</h2>
+
+            <audio controls>
+                <source src="audio/town.mp3" type="audio/mpeg">
+                Your browser does not support this audio.
+            </audio>
+
+        </section>
+
+    </main>
+
+    <!-- Pied de page -->
+    <footer>
+
+        <p>&copy; 2026 - My Website</p>
+
+        <p>
+            This website was created as part of an
+            educational and experimental project.
+        </p>
+        <!-- Retour en haut de la page -->
+        <p>
+            If you want to return to the top of the page,
+            click on <a href="#top">TOP</a>.
+        </p>
+
+    </footer>
+
+</body>
+
+</html>

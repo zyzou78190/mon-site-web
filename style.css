@@ -1,0 +1,443 @@
+/* PARAMETRES GENERAUX DU SITE */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: white;
+    color: #222222;
+}
+
+/* BARRE DE NAVIGATION */
+
+nav {
+    background-color: #eeeeee;
+    border-bottom: 1px solid #cccccc;
+}
+
+nav ul {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav li {
+    flex: 1;
+    text-align: center;
+}
+
+nav a {
+    display: block;
+    padding: 25px 15px;
+    color: #222222;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+/* Couleurs du menu au survol */
+
+.nav-home:hover {
+    background-color: #7138bd;
+    color: white;
+}
+
+.nav-cv:hover {
+    background-color: #2563eb;
+    color: white;
+}
+
+.nav-interests:hover {
+    background-color: #be185d;
+    color: white;
+}
+
+.nav-culture:hover {
+    background-color: #c2410c;
+    color: white;
+}
+
+.nav-town:hover {
+    background-color: #15803d;
+    color: white;
+}
+
+.nav-iut:hover {
+    background-color: #0e7490;
+    color: white;
+}
+
+/* CONTENU PRINCIPAL */
+
+main {
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+}
+
+h1 {
+    text-align: center;
+    font-size: 45px;
+    margin-bottom: 40px;
+}
+
+/* PAGE HOME */
+
+/* Organisation des bannieres */
+
+.exploration {
+    width: 85%;
+    margin: auto;
+}
+
+.exploration a {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    color: #222222;
+    margin-bottom: 35px;
+}
+
+/* Dimensions des images */
+
+.exploration img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.exploration h2 {
+    font-size: 24px;
+    margin-top: 12px;
+}
+
+/* PAGE MY RESUME */
+
+/* Largeur du CV */
+
+.cv main {
+    max-width: 1000px;
+}
+
+/* Apparence des sections du CV */
+
+.cv section {
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+    padding: 25px;
+    margin-bottom: 25px;
+}
+
+/* Informations personnelles */
+
+.personal {
+    background-color: #f5f5f5;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+/* Photographie personnelle */
+
+.personal img {
+    width: 180px;
+    height: 220px;
+    max-width: 100%;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* Titres des sections du CV */
+
+.cv h2 {
+    font-size: 25px;
+    margin-top: 0;
+}
+
+/* Titres des formations et experiences */
+
+.cv h3 {
+    font-size: 18px;
+}
+
+/* Paragraphes du CV */
+
+.cv main p {
+    color: #555555;
+    line-height: 1.6;
+}
+
+/* Separations sous les titres */
+
+.education h2,
+.experience h2,
+.skills h2,
+.languages h2,
+.cv .interests h2 {
+    border-bottom: 1px solid #cccccc;
+    padding-bottom: 10px;
+}
+
+/* Organisation des competences et des langues */
+
+.abilities {
+    display: flex;
+    gap: 25px;
+}
+
+.skills {
+    flex: 2;
+}
+
+.languages {
+    flex: 1;
+}
+
+/* Apparence des listes du CV */
+
+.cv main li {
+    color: #555555;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+/* PAGE MY INTERESTS */
+
+/* Dimensions et centrage de la video */
+
+.interests video {
+    display: block;
+    width: 85%;
+    max-width: 900px;
+    height: auto;
+    margin: 40px auto;
+    border-radius: 8px;
+    background-color: black;
+}
+
+/* Espacement avant le pied de page */
+
+.interests main {
+    padding-bottom: 40px;
+}
+
+/* PAGE BOOKS AND FILMS */
+
+/* Largeur du contenu */
+
+.culture main {
+    max-width: 1100px;
+}
+
+/* Titres des categories */
+
+.culture h2 {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+/* Encadrement des oeuvres */
+
+.culture article {
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+    padding: 25px;
+    margin-bottom: 40px;
+}
+
+/* Titres des oeuvres */
+
+.culture h3 {
+    text-align: center;
+    font-size: 28px;
+    margin-top: 0;
+}
+
+/* Placement des images et des textes */
+
+.work-content {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+/* Dimensions des couvertures et affiches */
+
+.work-content img {
+    width: 250px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+/* Placement du texte */
+
+.work-text {
+    flex: 1;
+}
+
+/* Sous-titres */
+
+.work-text h4 {
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+/* Paragraphes */
+
+.work-text p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #555555;
+}
+
+/* Placement de l'affiche du film a droite */
+
+.films .work-content {
+    flex-direction: row-reverse;
+}
+
+/* PAGE MY TOWN */
+
+/* Centrage du contenu */
+
+.town main {
+    text-align: center;
+    max-width: 1000px;
+}
+
+/* Titres des sections */
+
+.town h2 {
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+/* Texte explicatif */
+
+.town main p {
+    color: #555555;
+    line-height: 1.6;
+}
+
+/* Conteneur de l'image cliquable */
+
+.town-image {
+    width: 100%;
+    max-width: 800px;
+    margin: 25px auto;
+    overflow-x: auto;
+}
+
+/* Dimensions fixes de l'image */
+
+.town-image img {
+    display: block;
+    width: 800px;
+    height: 480px;
+    border-radius: 8px;
+}
+
+/* Liens sous la photographie */
+
+.town-links a {
+    color: #2563eb;
+}
+
+/* Section audio */
+
+.town-audio {
+    background-color: #f5f5f5;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+    padding: 30px;
+    margin: 40px auto;
+}
+
+/* Dimensions du lecteur audio */
+
+.town audio {
+    width: 90%;
+    max-width: 600px;
+    margin: 15px auto;
+}
+
+/* PAGE MY IUT */
+
+/* Centrage du contenu */
+
+.iut main {
+    text-align: center;
+    max-width: 1000px;
+}
+
+/* Titres des sections */
+
+.iut h2 {
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+/* Photographie du campus */
+
+.campus img {
+    width: 100%;
+    max-width: 800px;
+    height: auto;
+    border-radius: 8px;
+}
+
+/* Nom de la formation */
+
+.campus p {
+    font-size: 20px;
+    color: #555555;
+    margin-top: 20px;
+}
+
+/* Separation entre le campus et la video */
+
+.iut-video {
+    border-top: 1px solid #cccccc;
+    margin-top: 40px;
+    padding-top: 25px;
+    padding-bottom: 30px;
+}
+
+/* Dimensions de la video YouTube */
+
+.iut-video iframe {
+    display: block;
+    width: 100%;
+    max-width: 800px;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    margin: 25px auto;
+    border: none;
+    border-radius: 8px;
+}
+
+/* NAVIGATION AU CLAVIER */
+
+a:focus-visible {
+    outline: 3px solid #2563eb;
+}
+
+/* PIED DE PAGE */
+
+footer {
+    background-color: #eeeeee;
+    border-top: 1px solid #cccccc;
+    text-align: center;
+    padding: 25px;
+    font-size: 14px;
+}
+
+footer a {
+    color: #2563eb;
+}
