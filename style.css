@@ -1,4 +1,6 @@
-/* PARAMETRES GENERAUX DU SITE */
+/* Dans cette partie, on définit l'apparence générale du site.
+On retire les marges du navigateur, on choisit la police Arial,
+un fond blanc et une couleur de texte proche du noir. */
 
 body {
     margin: 0;
@@ -7,7 +9,10 @@ body {
     color: #222222;
 }
 
-/* BARRE DE NAVIGATION */
+
+/* On s'occupe ici de la barre de navigation.
+On lui donne un fond gris clair et on ajoute un petit trait en dessous.
+Les différentes options du menu sont placées sur une même ligne. */
 
 nav {
     background-color: #eeeeee;
@@ -16,8 +21,6 @@ nav {
 
 nav ul {
     display: flex;
-    justify-content: space-around;
-    flex-wrap: wrap;
     list-style: none;
     padding: 0;
     margin: 0;
@@ -28,48 +31,52 @@ nav li {
     text-align: center;
 }
 
+
+/* On agrandit les liens du menu pour pouvoir cliquer
+sur toute la surface et pas seulement sur le texte.
+On retire aussi le soulignement et on met le texte en blanc et en gras. */
+
 nav a {
     display: block;
     padding: 25px 15px;
-    color: #222222;
+    color: white;
     text-decoration: none;
     font-size: 17px;
     font-weight: bold;
 }
 
-/* Couleurs du menu au survol */
 
-.nav-home:hover {
+/* On attribue une couleur différente à chaque option du menu.
+Ces couleurs restent les mêmes sur toutes les pages du site. */
+
+.nav-home {
     background-color: #7138bd;
-    color: white;
 }
 
-.nav-cv:hover {
+.nav-cv {
     background-color: #2563eb;
-    color: white;
 }
 
-.nav-interests:hover {
+.nav-interests {
     background-color: #be185d;
-    color: white;
 }
 
-.nav-culture:hover {
+.nav-culture {
     background-color: #c2410c;
-    color: white;
 }
 
-.nav-town:hover {
+.nav-town {
     background-color: #15803d;
-    color: white;
 }
 
-.nav-iut:hover {
+.nav-iut {
     background-color: #0e7490;
-    color: white;
 }
 
-/* CONTENU PRINCIPAL */
+
+/* On définit la largeur de la partie principale des pages.
+Elle occupe 90% de la largeur disponible sans dépasser 1200 pixels.
+On centre ensuite le contenu et on laisse un espace en haut et en bas. */
 
 main {
     width: 90%;
@@ -77,20 +84,91 @@ main {
     margin: 40px auto;
 }
 
+
+/* On centre le titre principal de chaque page.
+On augmente sa taille et on laisse un espace en dessous
+pour le séparer du reste du contenu. */
+
 h1 {
     text-align: center;
     font-size: 45px;
     margin-bottom: 40px;
 }
 
-/* PAGE HOME */
 
-/* Organisation des bannieres */
+/* On réduit légèrement la largeur maximale du contenu
+sur les pages du CV, de la ville et de l'IUT. */
+
+.cv main,
+.town main,
+.iut main {
+    max-width: 1000px;
+}
+
+
+/* On centre les textes et le contenu en ligne
+sur les pages de présentation de la ville et de l'IUT. */
+
+.town main,
+.iut main {
+    text-align: center;
+}
+
+
+/* On donne la même taille aux titres secondaires
+de ces trois pages et on ajoute un espace sous chacun d'eux. */
+
+.culture h2,
+.town h2,
+.iut h2 {
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+
+/* On utilise une couleur grise pour les différents textes.
+On augmente également l'espace entre les lignes
+pour que les paragraphes et les listes soient plus faciles à lire. */
+
+.cv main p,
+.cv main li,
+.town main p,
+.work-text p {
+    color: #555555;
+    line-height: 1.6;
+}
+
+
+/* On ajoute une bordure grise autour des sections du CV,
+des présentations de livres et de films et du bloc audio.
+On arrondit les angles et on laisse de la place à l'intérieur des blocs. */
+
+.cv section,
+.culture article,
+.town-audio {
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+    padding: 25px;
+}
+
+
+
+
+/* ---------------- PAGE D'ACCUEIL ---------------- */
+
+
+/* On définit la largeur du bloc qui contient toutes les bannières.
+On le centre pour avoir le même espace à gauche et à droite. */
 
 .exploration {
     width: 85%;
     margin: auto;
 }
+
+
+/* On place les différentes bannières les unes sous les autres.
+On centre leurs titres, on retire le soulignement des liens
+et on laisse un espace entre chaque bannière. */
 
 .exploration a {
     display: block;
@@ -100,7 +178,10 @@ h1 {
     margin-bottom: 35px;
 }
 
-/* Dimensions des images */
+
+/* On donne la même largeur et la même hauteur aux bannières.
+Les images sont recadrées pour remplir toute la surface
+sans être déformées. On arrondit également leurs angles. */
 
 .exploration img {
     width: 100%;
@@ -109,39 +190,44 @@ h1 {
     border-radius: 8px;
 }
 
+
+/* On définit la taille des titres placés sous les images
+et on laisse un petit espace entre chaque image et son titre. */
+
 .exploration h2 {
     font-size: 24px;
     margin-top: 12px;
 }
 
-/* PAGE MY RESUME */
 
-/* Largeur du CV */
 
-.cv main {
-    max-width: 1000px;
-}
 
-/* Apparence des sections du CV */
+/* ---------------- PAGE DU CV ---------------- */
+
+
+/* On laisse un espace de 25 pixels sous chaque section
+pour bien séparer les différentes parties du CV. */
 
 .cv section {
-    border: 1px solid #cccccc;
-    border-radius: 8px;
-    padding: 25px;
     margin-bottom: 25px;
 }
 
-/* Informations personnelles */
+
+/* On donne un fond gris clair à la partie des informations personnelles.
+On place la photo et les informations côte à côte,
+puis on les centre verticalement en laissant un espace entre les deux. */
 
 .personal {
     background-color: #f5f5f5;
     display: flex;
     align-items: center;
-    flex-wrap: wrap;
     gap: 30px;
 }
 
-/* Photographie personnelle */
+
+/* On fixe les dimensions de la photo du CV.
+On recadre la photo pour qu'elle remplisse son emplacement
+sans être déformée et on arrondit ses angles. */
 
 .personal img {
     width: 180px;
@@ -151,27 +237,26 @@ h1 {
     border-radius: 8px;
 }
 
-/* Titres des sections du CV */
+
+/* On donne la même taille aux titres des différentes parties du CV.
+On retire leur marge supérieure pour les rapprocher du haut des sections. */
 
 .cv h2 {
     font-size: 25px;
     margin-top: 0;
 }
 
-/* Titres des formations et experiences */
+
+/* On utilise une taille plus petite pour les sous-titres
+qui présentent les formations et les expériences professionnelles. */
 
 .cv h3 {
     font-size: 18px;
 }
 
-/* Paragraphes du CV */
 
-.cv main p {
-    color: #555555;
-    line-height: 1.6;
-}
-
-/* Separations sous les titres */
+/* On ajoute un trait gris sous les titres des différentes rubriques.
+On laisse également un petit espace entre le titre et le trait. */
 
 .education h2,
 .experience h2,
@@ -182,12 +267,19 @@ h1 {
     padding-bottom: 10px;
 }
 
-/* Organisation des competences et des langues */
+
+/* On place la partie des compétences et celle des langues
+sur une même ligne en laissant 25 pixels entre les deux. */
 
 .abilities {
     display: flex;
     gap: 25px;
 }
+
+
+/* On donne plus de place aux compétences qu'aux langues.
+Le bloc des compétences reçoit 2 fois plus d'espace
+que celui des langues. */
 
 .skills {
     flex: 2;
@@ -197,17 +289,24 @@ h1 {
     flex: 1;
 }
 
-/* Apparence des listes du CV */
+
+/* On ajoute un espace entre les éléments des différentes listes
+pour éviter que les informations soient trop rapprochées. */
 
 .cv main li {
-    color: #555555;
-    line-height: 1.6;
     margin-bottom: 10px;
 }
 
-/* PAGE MY INTERESTS */
 
-/* Dimensions et centrage de la video */
+
+
+/* ---------------- PAGE DES CENTRES D'INTERET ---------------- */
+
+
+/* On centre la vidéo des centres d'intérêt sur la page.
+On limite sa largeur à 900 pixels et on laisse sa hauteur
+s'adapter automatiquement pour garder les bonnes proportions.
+On ajoute aussi des marges, un fond noir et des angles arrondis. */
 
 .interests video {
     display: block;
@@ -219,46 +318,48 @@ h1 {
     background-color: black;
 }
 
-/* Espacement avant le pied de page */
 
-.interests main {
-    padding-bottom: 40px;
-}
 
-/* PAGE BOOKS AND FILMS */
 
-/* Largeur du contenu */
+/* ---------------- PAGE DES LIVRES ET DES FILMS ---------------- */
+
+
+/* On limite la largeur du contenu de cette page à 1100 pixels. */
 
 .culture main {
     max-width: 1100px;
 }
 
-/* Titres des categories */
 
-.culture h2 {
+/* On centre les titres des catégories ainsi que les noms
+du livre et du film présentés sur la page. */
+
+.culture h2,
+.culture h3 {
     text-align: center;
-    font-size: 28px;
-    margin-bottom: 25px;
 }
 
-/* Encadrement des oeuvres */
+
+/* On laisse un espace sous chaque article
+pour séparer la présentation du livre de celle du film. */
 
 .culture article {
-    border: 1px solid #cccccc;
-    border-radius: 8px;
-    padding: 25px;
     margin-bottom: 40px;
 }
 
-/* Titres des oeuvres */
+
+/* On donne une taille de 28 pixels aux titres des oeuvres
+et on retire la marge située au-dessus. */
 
 .culture h3 {
-    text-align: center;
     font-size: 28px;
     margin-top: 0;
 }
 
-/* Placement des images et des textes */
+
+/* On place les images et les textes côte à côte.
+On les centre verticalement et on laisse 30 pixels
+entre chaque image et le texte qui l'accompagne. */
 
 .work-content {
     display: flex;
@@ -266,7 +367,10 @@ h1 {
     gap: 30px;
 }
 
-/* Dimensions des couvertures et affiches */
+
+/* On donne une largeur de 250 pixels aux couvertures et aux affiches.
+La hauteur s'adapte automatiquement pour conserver les proportions
+des images. On arrondit légèrement leurs angles. */
 
 .work-content img {
     width: 250px;
@@ -275,66 +379,58 @@ h1 {
     border-radius: 5px;
 }
 
-/* Placement du texte */
+
+/* On laisse le texte occuper l'espace disponible à côté de l'image. */
 
 .work-text {
     flex: 1;
 }
 
-/* Sous-titres */
+
+/* On modifie la taille des sous-titres des présentations
+et on laisse un petit espace entre les sous-titres et les paragraphes. */
 
 .work-text h4 {
     font-size: 19px;
     margin-bottom: 10px;
 }
 
-/* Paragraphes */
+
+/* On donne une taille de 16 pixels au texte
+des introductions et des avis sur les oeuvres. */
 
 .work-text p {
     font-size: 16px;
-    line-height: 1.7;
-    color: #555555;
 }
 
-/* Placement de l'affiche du film a droite */
+
+/* On inverse la position du texte et de l'image dans la partie du film.
+La couverture du livre reste à gauche, tandis que l'affiche du film
+se retrouve à droite de son texte. */
 
 .films .work-content {
     flex-direction: row-reverse;
 }
 
-/* PAGE MY TOWN */
 
-/* Centrage du contenu */
 
-.town main {
-    text-align: center;
-    max-width: 1000px;
-}
 
-/* Titres des sections */
+/* ---------------- PAGE DE LA VILLE ---------------- */
 
-.town h2 {
-    font-size: 28px;
-    margin-bottom: 25px;
-}
 
-/* Texte explicatif */
-
-.town main p {
-    color: #555555;
-    line-height: 1.6;
-}
-
-/* Conteneur de l'image cliquable */
+/* On donne une largeur de 800 pixels au bloc
+qui contient la photographie de Dreux et on le centre sur la page. */
 
 .town-image {
-    width: 100%;
-    max-width: 800px;
+    width: 800px;
     margin: 25px auto;
-    overflow-x: auto;
 }
 
-/* Dimensions fixes de l'image */
+
+/* On fixe les dimensions de la photo à 800 pixels de large
+et 480 pixels de haut pour garder les bonnes coordonnées
+des deux zones cliquables du ciel et des bâtiments.
+On arrondit également les angles de la photographie. */
 
 .town-image img {
     display: block;
@@ -343,23 +439,19 @@ h1 {
     border-radius: 8px;
 }
 
-/* Liens sous la photographie */
 
-.town-links a {
-    color: #2563eb;
-}
-
-/* Section audio */
+/* On ajoute un fond gris clair à la partie audio.
+On laisse également un espace au-dessus et en dessous du bloc
+pour le séparer du reste de la présentation. */
 
 .town-audio {
     background-color: #f5f5f5;
-    border: 1px solid #cccccc;
-    border-radius: 8px;
-    padding: 30px;
     margin: 40px auto;
 }
 
-/* Dimensions du lecteur audio */
+
+/* On donne une largeur de 90% au lecteur audio
+sans dépasser 600 pixels et on ajoute des marges autour du lecteur. */
 
 .town audio {
     width: 90%;
@@ -367,23 +459,15 @@ h1 {
     margin: 15px auto;
 }
 
-/* PAGE MY IUT */
 
-/* Centrage du contenu */
 
-.iut main {
-    text-align: center;
-    max-width: 1000px;
-}
 
-/* Titres des sections */
+/* ---------------- PAGE DE L'IUT ---------------- */
 
-.iut h2 {
-    font-size: 28px;
-    margin-bottom: 25px;
-}
 
-/* Photographie du campus */
+/* On limite la largeur de la photo du campus à 800 pixels.
+On laisse la hauteur s'adapter automatiquement à la largeur
+pour ne pas déformer la photo et on arrondit ses angles. */
 
 .campus img {
     width: 100%;
@@ -392,7 +476,10 @@ h1 {
     border-radius: 8px;
 }
 
-/* Nom de la formation */
+
+/* On augmente la taille du texte qui présente la formation.
+On utilise une couleur grise et on laisse un espace
+entre la photographie du campus et ce texte. */
 
 .campus p {
     font-size: 20px;
@@ -400,16 +487,21 @@ h1 {
     margin-top: 20px;
 }
 
-/* Separation entre le campus et la video */
+
+/* On ajoute un trait gris entre la présentation du campus
+et la partie contenant la vidéo YouTube.
+On laisse un espace de chaque côté du trait. */
 
 .iut-video {
     border-top: 1px solid #cccccc;
     margin-top: 40px;
     padding-top: 25px;
-    padding-bottom: 30px;
 }
 
-/* Dimensions de la video YouTube */
+
+/* On centre le lecteur YouTube et on limite sa largeur à 800 pixels.
+On conserve le format 16/9 de la vidéo, on retire sa bordure
+et on arrondit les angles du lecteur. */
 
 .iut-video iframe {
     display: block;
@@ -420,24 +512,4 @@ h1 {
     margin: 25px auto;
     border: none;
     border-radius: 8px;
-}
-
-/* NAVIGATION AU CLAVIER */
-
-a:focus-visible {
-    outline: 3px solid #2563eb;
-}
-
-/* PIED DE PAGE */
-
-footer {
-    background-color: #eeeeee;
-    border-top: 1px solid #cccccc;
-    text-align: center;
-    padding: 25px;
-    font-size: 14px;
-}
-
-footer a {
-    color: #2563eb;
 }
